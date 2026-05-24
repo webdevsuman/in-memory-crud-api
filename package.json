@@ -1,0 +1,18 @@
+{
+  "name": "in-memory-crud-api",
+  "version": "1.0.0",
+  "description": "Building RESTful API using express.js that performs CRUD operations on product data stored in-memory",
+  "license": "ISC",
+  "author": "SUMAN DAS",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "joi": "^18.2.1"
+  }
+}
